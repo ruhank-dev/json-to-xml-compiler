@@ -1,0 +1,17 @@
+<root>
+  <course>Compiler Construction</course>
+  <code>CS-4031</code>
+  <active>true</active>
+  <rating>4.8</rating>
+  <topics>
+    <item>Flex</item>
+    <item>Bison</item>
+    <item>AST</item>
+    <item>Code Generation</item>
+  </topics>
+  <instructor>
+    <name>Nirmal Tariq</name>
+    <office>C-110</office>
+  </instructor>
+  <notes/>
+</root>

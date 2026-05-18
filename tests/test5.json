@@ -1,0 +1,12 @@
+{
+  "course": "Compiler Construction",
+  "code": "CS-4031",
+  "active": true,
+  "rating": 4.8,
+  "topics": ["Flex", "Bison", "AST", "Code Generation"],
+  "instructor": {
+    "name": "Nirmal Tariq",
+    "office": "C-110"
+  },
+  "notes": null
+}

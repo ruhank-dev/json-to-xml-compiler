@@ -1,0 +1,21 @@
+# Build
+json2xml
+*.exe
+*.o
+*.obj
+
+# Generated files
+src/lex.yy.c
+src/parser.tab.c
+src/parser.tab.h
+
+# IDE
+.vscode/
+.idea/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
